@@ -1,0 +1,6 @@
+comandos de git bash:
+git --version
+git config --global user.name/mail
+git init
+git add .
+git commit -m "x commit"
